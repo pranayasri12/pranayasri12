@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Pranaya Sree, an Electronics and Communication Engineering student passionate about semiconductor technologies, FPGA design, embedded systems, and digital hardware development. I enjoy building practical projects using Verilog, Vivado, and RISC-V based architectures, with hands-on experience in FPGA implementation, RTL design, and hardware verification.<br><br>I have worked on projects such as APB-compatible GPIO peripheral design, FIFO implementation, and object detection using a PYNQ board with YOLOv5. I am continuously improving my skills in Verilog/SystemVerilog, embedded systems, and semiconductor design flow, aiming to build a strong career in VLSI and hardware engineering.
+Hi, I'm Pranayasri Modala, an Electronics and Communication Engineering student  with strong interests in software development, artificial intelligence, and problem-solving. Experienced in developing practical projects including a chatbot using Jupyter Notebook, a plant disease detection system, and a wealth map application. Skilled in Python, web technologies, and building user-focused applications with an eagerness to learn new technologies and contribute to innovative software solutions. Highly motivated to grow in the IT industry through continuous learning, teamwork, and hands-on project development.
 
 
 ## 🌐 Socials:
